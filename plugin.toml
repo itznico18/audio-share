@@ -1,0 +1,19 @@
+﻿id          = "audio-share"
+name        = "Audio Share"
+icon        = "headphones"
+size        = "small"
+run         = ["python", "main.py"]
+mode        = "live"
+hotkey      = "ctrl+alt+shift+KeyA"   # toggles sharing on/off
+page_size   = [560, 360]
+requires    = ["PyAudioWPatch", "numpy"]
+description = "Play your PC audio on several headphones or speakers at once, with per-device volume and sync delay."
+version     = "1.0.0"
+
+[taskbar]
+preview_width = 240
+popup_width   = 340
+popup_height  = 220
+
+
+
