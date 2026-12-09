@@ -9,13 +9,6 @@ Share audio playing on a Windows PC with additional speakers or headphones. The 
 
 The FlexAudio 0.8.2 Windows x64 runtime is included under `vendor/`. Fenn installs PyAudioWPatch and NumPy into the plugin's isolated dependency folder.
 
-## Install on another computer
-
-1. Install and open Fenn once.
-2. Copy this plugin folder to `%APPDATA%\Fenn\plugins\audio-share`. Make sure `plugin.toml` is directly inside that folder.
-3. Let Fenn load the plugin and install its declared dependencies.
-4. Open Audio Share, select the additional playback devices, and enable **Share audio**.
-
 ## Use
 
 - Audio Share captures system audio while excluding its own process, then sends it to each enabled output.
