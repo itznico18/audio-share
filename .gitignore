@@ -1,6 +1,1 @@
 __pycache__/
-*.py[cod]
-.data/
-.venv/
-.pytest_cache/
-*.log
